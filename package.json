@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "random-referer": "^0.0.4",
+    "user-agents": "^1.1.669"
+  }
+}
